@@ -1,0 +1,1 @@
+1. [good first issues](https://goodfirstissue.dev/language/cplusplus)
